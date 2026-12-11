@@ -100,11 +100,16 @@ vinyl.addEventListener('click', () => {
   setPlaying(!vinyl.classList.contains('spinning'));
 });
 
+const spotifyPlayer = document.getElementById('spotifyPlayer');
 songs.forEach(song => {
   song.addEventListener('click', () => {
     songs.forEach(s => s.classList.remove('active'));
     song.classList.add('active');
     vinylTitle.textContent = song.dataset.title;
     setPlaying(true);
+    if (song.dataset.spotify) {
+      spotifyPlayer.src =
+        `https://open.spotify.com/embed/track/${song.dataset.spotify}?utm_source=generator&theme=0`;
+    }
   });
 });

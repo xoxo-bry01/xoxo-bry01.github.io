@@ -286,3 +286,10 @@ footer {
   .page::before { left: -14px; }
   .vinyl-wrap, .vinyl { width: 250px; height: 250px; }
 }
+
+.spotify-player { margin-top: 42px; }
+.spotify-player iframe {
+  border: 1px solid rgba(46, 75, 255, 0.45);
+  border-radius: 16px;
+  box-shadow: 0 18px 44px rgba(46, 75, 255, 0.35);
+}
