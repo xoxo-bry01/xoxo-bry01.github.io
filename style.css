@@ -293,3 +293,17 @@ footer {
   border-radius: 16px;
   box-shadow: 0 18px 44px rgba(46, 75, 255, 0.35);
 }
+
+/* bryanna's photo, glowing ring */
+.about-photo {
+  width: 190px; height: 190px; border-radius: 50%;
+  object-fit: cover; object-position: center 18%;
+  border: 3px solid transparent;
+  background: linear-gradient(var(--bg), var(--bg)) padding-box,
+              linear-gradient(135deg, var(--pink), var(--blue)) border-box;
+  box-shadow: 0 18px 44px rgba(255,122,195,.35), 0 0 44px rgba(46,75,255,.35);
+  transform: rotate(-2deg);
+  transition: transform .35s cubic-bezier(.22,1,.36,1);
+  margin-bottom: 28px;
+}
+.about-photo:hover { transform: rotate(0deg) scale(1.04); }
