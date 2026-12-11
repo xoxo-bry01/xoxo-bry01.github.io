@@ -287,7 +287,7 @@ footer {
   .vinyl-wrap, .vinyl { width: 250px; height: 250px; }
 }
 
-.spotify-player { margin-top: 42px; }
+.spotify-player { margin-top: 42px; min-height: 80px; }
 .spotify-player iframe {
   border: 1px solid rgba(46, 75, 255, 0.45);
   border-radius: 16px;

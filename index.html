@@ -121,7 +121,7 @@
   <!-- MUSIC -->
   <section class="page" id="music">
     <h2><span class="chapter">chapter four</span>on repeat</h2>
-    <p class="music-intro">coding sounds better with music. pick a song, press play 🎧</p>
+    <p class="music-intro">coding sounds better with music. click a song and it plays right here 🎧</p>
     <div class="music-grid">
       <div class="vinyl-side">
         <div class="vinyl-wrap">
@@ -132,23 +132,21 @@
           </div>
           <div class="tonearm" id="tonearm"></div>
         </div>
-        <p class="vinyl-hint" id="vinylHint">click the vinyl to spin it</p>
+        <p class="vinyl-hint" id="vinylHint">click a song to play it</p>
       </div>
-      <!-- swap these for your real favourite songs! -->
+      <!-- bryanna's actual favourite songs ✧ click one to play -->
       <ol class="song-list" id="songList">
-        <li data-title="best part" data-spotify="1RMJOxR6GRPsBHL8qeC2ux"><span class="song-num">01</span><div><strong>Best Part</strong><small>Daniel Caesar ft. H.E.R.</small></div><span class="song-note">♪</span></li>
-        <li data-title="get you" data-spotify="7zFXmv6vqI4qOt4yGf3jYZ"><span class="song-num">02</span><div><strong>Get You</strong><small>Daniel Caesar ft. Kali Uchis</small></div><span class="song-note">♪</span></li>
-        <li data-title="japanese denim" data-spotify="7IVukH71OXfAu3KudrrizN"><span class="song-num">03</span><div><strong>Japanese Denim</strong><small>Daniel Caesar</small></div><span class="song-note">♪</span></li>
-        <li data-title="your fave song"><span class="song-num">04</span><div><strong>your fave song here</strong><small>swap me in index.html</small></div><span class="song-note">♪</span></li>
-        <li data-title="another fave"><span class="song-num">05</span><div><strong>another fave here</strong><small>swap me too</small></div><span class="song-note">♪</span></li>
+        <li data-title="silver lining" data-spotify="4tyjNEHKos3lZPYAfTiMKH"><span class="song-num">01</span><div><strong>Silver Lining</strong><small>Laufey</small></div><span class="song-note">♪</span></li>
+        <li data-title="toronto 2014" data-spotify="0A0WWWsf5pSYW9sGnWaziK"><span class="song-num">02</span><div><strong>Toronto 2014</strong><small>Daniel Caesar ft. Mustafa</small></div><span class="song-note">♪</span></li>
+        <li data-title="kiss me more" data-spotify="3DarAbFujv6eYNliUTyqtz"><span class="song-num">03</span><div><strong>Kiss Me More</strong><small>Doja Cat ft. SZA</small></div><span class="song-note">♪</span></li>
+        <li data-title="not allowed" data-spotify="3IznIgmXtrUaoPWpQTy5jB"><span class="song-num">04</span><div><strong>Not Allowed</strong><small>TV Girl</small></div><span class="song-note">♪</span></li>
+        <li data-title="all mine" data-spotify="3XgGQ1wjo5khvq2UImjyNF"><span class="song-num">05</span><div><strong>All Mine</strong><small>Brent Faiyaz</small></div><span class="song-note">♪</span></li>
+        <li data-title="seasons" data-spotify="0aVd7QiY8BstysHb62c5Fi"><span class="song-num">06</span><div><strong>Seasons</strong><small>wave to earth</small></div><span class="song-note">♪</span></li>
+        <li data-title="you don't know my name" data-spotify="5O1nPQg3iXygSFtuouaLt0"><span class="song-num">07</span><div><strong>You Don't Know My Name</strong><small>Alicia Keys</small></div><span class="song-note">♪</span></li>
       </ol>
     </div>
     <div class="spotify-player">
-      <iframe id="spotifyPlayer" title="spotify player"
-        src="https://open.spotify.com/embed/track/1RMJOxR6GRPsBHL8qeC2ux?utm_source=generator&theme=0"
-        width="100%" height="152" frameborder="0" allowfullscreen
-        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-        loading="lazy"></iframe>
+      <div id="spotifyPlayer"></div>
     </div>
   </section>
 
@@ -168,6 +166,7 @@
   <p>made by Bryanna with 💙 and 🩷 and a little fairy dust</p>
 </footer>
 
+<script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
 <script src="script.js"></script>
 </body>
 </html>

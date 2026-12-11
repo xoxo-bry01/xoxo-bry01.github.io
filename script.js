@@ -83,7 +83,7 @@ function drawSparkles() {
 }
 drawSparkles();
 
-/* the vinyl: click to spin, pick a song to play it */
+/* the vinyl + spotify: click a song, it plays right here */
 const vinyl = document.getElementById('vinyl');
 const tonearm = document.getElementById('tonearm');
 const vinylTitle = document.getElementById('vinylTitle');
@@ -93,23 +93,57 @@ const songs = document.querySelectorAll('#songList li');
 function setPlaying(playing) {
   vinyl.classList.toggle('spinning', playing);
   tonearm.classList.toggle('playing', playing);
-  vinylHint.textContent = playing ? 'now spinning ♪ click to pause' : 'click the vinyl to spin it';
+  vinylHint.textContent = playing ? 'now spinning ♪ click the vinyl to pause' : 'click a song to play it';
 }
 
+/* spotify iframe api: lets the song list actually press play */
+let spotifyController = null;
+window.onSpotifyIframeApiReady = (IFrameAPI) => {
+  const element = document.getElementById('spotifyPlayer');
+  const options = {
+    width: '100%',
+    height: '80',
+    uri: 'spotify:track:4tyjNEHKos3lZPYAfTiMKH'
+  };
+  IFrameAPI.createController(element, options, (controller) => {
+    spotifyController = controller;
+    /* keep the vinyl honest: spin only while music is really playing */
+    controller.addListener('playback_update', (e) => {
+      setPlaying(!e.data.isPaused);
+    });
+  });
+};
+
+/* if the api gets blocked, fall back to a plain embed */
+setTimeout(() => {
+  if (!spotifyController) {
+    document.getElementById('spotifyPlayer').innerHTML =
+      '<iframe title="spotify player" src="https://open.spotify.com/embed/track/4tyjNEHKos3lZPYAfTiMKH?utm_source=generator&theme=0" width="100%" height="80" frameborder="0" allowfullscreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>';
+  }
+}, 4000);
+
 vinyl.addEventListener('click', () => {
-  setPlaying(!vinyl.classList.contains('spinning'));
+  if (spotifyController) {
+    spotifyController.togglePlay();
+  } else {
+    setPlaying(!vinyl.classList.contains('spinning'));
+  }
 });
 
-const spotifyPlayer = document.getElementById('spotifyPlayer');
 songs.forEach(song => {
   song.addEventListener('click', () => {
     songs.forEach(s => s.classList.remove('active'));
     song.classList.add('active');
     vinylTitle.textContent = song.dataset.title;
     setPlaying(true);
-    if (song.dataset.spotify) {
-      spotifyPlayer.src =
-        `https://open.spotify.com/embed/track/${song.dataset.spotify}?utm_source=generator&theme=0`;
+    if (spotifyController && song.dataset.spotify) {
+      spotifyController.loadUri(`spotify:track:${song.dataset.spotify}`);
+      setTimeout(() => spotifyController.play(), 350);
+    } else if (song.dataset.spotify) {
+      const frame = document.querySelector('#spotifyPlayer iframe');
+      if (frame) {
+        frame.src = `https://open.spotify.com/embed/track/${song.dataset.spotify}?utm_source=generator&theme=0`;
+      }
     }
   });
 });
