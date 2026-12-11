@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bryanna ✧ portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500;1,700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="sparkles"></canvas>
+
+<nav>
+  <a class="logo" href="#top">bryanna <span>✧</span></a>
+  <div class="nav-links">
+    <a href="#about">about</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#music">music</a>
+    <a href="#contact">contact</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="glow glow-blue"></div>
+  <div class="glow glow-pink"></div>
+  <p class="hero-hi">hi, i'm</p>
+  <h1 id="heroName">Bryanna</h1>
+  <p class="hero-sub">computing student <span>✧</span> app builder <span>✧</span> romantasy reader</p>
+  <div class="hero-btns">
+    <a class="btn btn-pink" href="#projects">see my projects</a>
+    <a class="btn btn-ghost" href="https://github.com/xoxo-bry01" target="_blank" rel="noopener">my github</a>
+  </div>
+  <a class="scroll-hint" href="#about">scroll to open the book ↓</a>
+</header>
+
+<main>
+
+  <!-- ABOUT -->
+  <section class="page" id="about">
+    <h2><span class="chapter">chapter one</span>about me</h2>
+    <div class="about-grid">
+      <div class="code-card">
+        <div class="code-dots"><i></i><i></i><i></i></div>
+        <pre><code><span class="kw">class</span> <span class="cls">Bryanna</span> <span class="kw">extends</span> <span class="cls">Developer</span> {
+  String name = <span class="str">'Bryanna'</span>;
+  String role = <span class="str">'computing student + app builder'</span>;
+  List&lt;String&gt; loves = [
+    <span class="str">'romantasy books'</span>,
+    <span class="str">'daniel caesar'</span>,
+    <span class="str">'whimsical coding projects'</span>,
+  ];
+  String currentlyBuilding = <span class="str">'April Farm app 🐴'</span>;
+
+  <span class="kw">void</span> aboutMe() {
+    print(<span class="str">'hi! i build apps and little '
+          'magical things with code ✨'</span>);
+  }
+}</code></pre>
+      </div>
+      <div class="about-text">
+        <p>I'm a Level 3 computing student who fell in love with building things that feel a little bit magical. Right now I'm building a real booking app for an equestrian business, and in my spare time I make tiny whimsical experiments just to see what's possible.</p>
+        <p>When I'm not coding, I'm reading romantasy, listening to Daniel Caesar on repeat, or learning Korean. This site is my digital garden corner of the internet — part portfolio, part scrapbook.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="page" id="skills">
+    <h2><span class="chapter">chapter two</span>skills &amp; tools</h2>
+    <div class="skills-grid">
+      <div class="card skill"><span class="skill-icon">📱</span><h3>Flutter</h3><p>cross-platform apps</p></div>
+      <div class="card skill"><span class="skill-icon">🎯</span><h3>Dart</h3><p>my main language</p></div>
+      <div class="card skill"><span class="skill-icon">🐍</span><h3>Python</h3><p>scripts &amp; systems</p></div>
+      <div class="card skill"><span class="skill-icon">✨</span><h3>JavaScript</h3><p>web magic</p></div>
+      <div class="card skill"><span class="skill-icon">🎨</span><h3>HTML &amp; CSS</h3><p>designing pages</p></div>
+      <div class="card skill"><span class="skill-icon">⚡</span><h3>Supabase</h3><p>databases &amp; auth</p></div>
+      <div class="card skill"><span class="skill-icon">🐙</span><h3>GitHub</h3><p>version control</p></div>
+      <div class="card skill"><span class="skill-icon">💻</span><h3>VS Code</h3><p>my home base</p></div>
+      <div class="card skill"><span class="skill-icon">🎮</span><h3>Godot</h3><p>little games</p></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="page" id="projects">
+    <h2><span class="chapter">chapter three</span>projects</h2>
+    <div class="projects-grid">
+      <article class="card project featured">
+        <p class="project-tag">real client ✧ college project</p>
+        <h3>April Farm 🐴</h3>
+        <p>A booking app for a real equestrian business — events and clinics, an arena diary, livery management, notifications and a full admin dashboard with a live activity feed.</p>
+        <div class="tags"><span>Flutter</span><span>Dart</span><span>Supabase</span></div>
+        <a href="https://github.com/xoxo-bry01/April_Farm" target="_blank" rel="noopener">view on github →</a>
+      </article>
+      <article class="card project">
+        <p class="project-tag">whimsical experiment</p>
+        <h3>Fairy Dust ✨</h3>
+        <p>Hand-tracking magic in the browser: pinch to write in powdered gold dust, cup your hands to form a ball, push to shoot it.</p>
+        <div class="tags"><span>JavaScript</span><span>MediaPipe</span></div>
+        <a href="https://github.com/xoxo-bry01/fair-dust" target="_blank" rel="noopener">view on github →</a>
+      </article>
+      <article class="card project">
+        <p class="project-tag">game dev</p>
+        <h3>Mimi 🎮</h3>
+        <p>A little game I'm building and experimenting with in Godot.</p>
+        <div class="tags"><span>Godot</span><span>GDScript</span></div>
+        <a href="https://github.com/xoxo-bry01/mimi" target="_blank" rel="noopener">view on github →</a>
+      </article>
+      <article class="card project">
+        <p class="project-tag">web design</p>
+        <h3>Luxe Locks &amp; Glow 💇🏾‍♀️</h3>
+        <p>A website I designed and built, all by hand.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span></div>
+        <a href="https://github.com/xoxo-bry01/Luxe-Locks-andGlow" target="_blank" rel="noopener">view on github →</a>
+      </article>
+      <article class="card project">
+        <p class="project-tag">python</p>
+        <h3>Tournament Scoring 🏆</h3>
+        <p>A system for scoring and tracking tournament results.</p>
+        <div class="tags"><span>Python</span></div>
+        <a href="https://github.com/xoxo-bry01/Tournament_scoring_system" target="_blank" rel="noopener">view on github →</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- MUSIC -->
+  <section class="page" id="music">
+    <h2><span class="chapter">chapter four</span>on repeat</h2>
+    <p class="music-intro">coding sounds better with music. click the vinyl, pick a song 🎧</p>
+    <div class="music-grid">
+      <div class="vinyl-side">
+        <div class="vinyl-wrap">
+          <div class="vinyl" id="vinyl" title="click me">
+            <div class="vinyl-shine"></div>
+            <div class="vinyl-label"><span id="vinylTitle">bryanna's faves</span></div>
+            <div class="vinyl-hole"></div>
+          </div>
+          <div class="tonearm" id="tonearm"></div>
+        </div>
+        <p class="vinyl-hint" id="vinylHint">click the vinyl to spin it</p>
+      </div>
+      <!-- swap these for your real favourite songs! -->
+      <ol class="song-list" id="songList">
+        <li data-title="best part"><span class="song-num">01</span><div><strong>Best Part</strong><small>Daniel Caesar ft. H.E.R.</small></div><span class="song-note">♪</span></li>
+        <li data-title="get you"><span class="song-num">02</span><div><strong>Get You</strong><small>Daniel Caesar ft. Kali Uchis</small></div><span class="song-note">♪</span></li>
+        <li data-title="japanese denim"><span class="song-num">03</span><div><strong>Japanese Denim</strong><small>Daniel Caesar</small></div><span class="song-note">♪</span></li>
+        <li data-title="your fave song"><span class="song-num">04</span><div><strong>your fave song here</strong><small>swap me in index.html</small></div><span class="song-note">♪</span></li>
+        <li data-title="another fave"><span class="song-num">05</span><div><strong>another fave here</strong><small>swap me too</small></div><span class="song-note">♪</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="page contact" id="contact">
+    <h2><span class="chapter">the end... for now</span>let's build something whimsical</h2>
+    <p>I'm always up for a new project, a collaboration, or just talking about books and code.</p>
+    <a class="btn btn-pink" href="https://github.com/xoxo-bry01" target="_blank" rel="noopener">find me on github</a>
+  </section>
+
+</main>
+
+<footer>
+  <p>made by bryanna with 💙 and 🩷 and a little fairy dust</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
